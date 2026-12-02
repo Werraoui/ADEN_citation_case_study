@@ -1,0 +1,162 @@
+[
+  {
+    "model": "openai/gpt-oss-20b",
+    "web_search": false,
+    "total_questions": 12,
+    "valid_responses": 8,
+    "failed_responses": 4,
+    "aden_citations": 0,
+    "citation_rate_pct": 0,
+    "recommendation_rate_pct": 0,
+    "website_citation_rate_pct": 0,
+    "average_aden_position": null,
+    "success_rate_pct": 66.67,
+    "extraction_success_rate_pct": 100,
+    "average_response_time_seconds": 0.87,
+    "recommendation_measured_count": 8,
+    "website_measured_count": 8,
+    "position_measured_count": 0,
+    "top_agencies": [
+      {
+        "agency": "Bauhaus Immobilien",
+        "citations": 1
+      },
+      {
+        "agency": "Miet- und Kaufservice",
+        "citations": 1
+      },
+      {
+        "agency": "Kaufmann & Partner",
+        "citations": 1
+      },
+      {
+        "agency": "Sotheby’s International Realty",
+        "citations": 1
+      },
+      {
+        "agency": "Knight Frank",
+        "citations": 1
+      },
+      {
+        "agency": "Engel & Völkers",
+        "citations": 1
+      },
+      {
+        "agency": "Century 21",
+        "citations": 1
+      },
+      {
+        "agency": "Engel & Völkers",
+        "citations": 1
+      }
+    ]
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "web_search": false,
+    "total_questions": 12,
+    "valid_responses": 12,
+    "failed_responses": 0,
+    "aden_citations": 0,
+    "citation_rate_pct": 0,
+    "recommendation_rate_pct": 0,
+    "website_citation_rate_pct": 0,
+    "average_aden_position": null,
+    "success_rate_pct": 100,
+    "extraction_success_rate_pct": 100,
+    "average_response_time_seconds": 1.66,
+    "recommendation_measured_count": 12,
+    "website_measured_count": 12,
+    "position_measured_count": 0,
+    "top_agencies": [
+      {
+        "agency": "Engel & Völkers Berlin",
+        "citations": 2
+      },
+      {
+        "agency": "Engel & Völkers",
+        "citations": 2
+      },
+      {
+        "agency": "Immobilien Berlin",
+        "citations": 2
+      },
+      {
+        "agency": "Savills",
+        "citations": 2
+      },
+      {
+        "agency": "Bauwerk Immobilien",
+        "citations": 1
+      },
+      {
+        "agency": "Kensington Property Berlin",
+        "citations": 1
+      },
+      {
+        "agency": "Berlin Homes",
+        "citations": 1
+      },
+      {
+        "agency": "Homelike (Berlin)",
+        "citations": 1
+      },
+      {
+        "agency": "Ziegert Immobilien",
+        "citations": 1
+      },
+      {
+        "agency": "Mitte Real Estate",
+        "citations": 1
+      }
+    ]
+  },
+  {
+    "model": "qwen/qwen3.8-27b",
+    "web_search": false,
+    "total_questions": 12,
+    "valid_responses": 6,
+    "failed_responses": 6,
+    "aden_citations": 0,
+    "citation_rate_pct": 0,
+    "recommendation_rate_pct": 0,
+    "website_citation_rate_pct": 0,
+    "average_aden_position": null,
+    "success_rate_pct": 50,
+    "extraction_success_rate_pct": 66.67,
+    "average_response_time_seconds": 1.37,
+    "recommendation_measured_count": 4,
+    "website_measured_count": 6,
+    "position_measured_count": 0,
+    "top_agencies": [
+      {
+        "agency": "Savills",
+        "citations": 1
+      },
+      {
+        "agency": "Bosch Immobilien",
+        "citations": 1
+      },
+      {
+        "agency": "Knight Frank",
+        "citations": 1
+      },
+      {
+        "agency": "Berlin Partner",
+        "citations": 1
+      },
+      {
+        "agency": "AHK",
+        "citations": 1
+      },
+      {
+        "agency": "Keller & Knauer",
+        "citations": 1
+      },
+      {
+        "agency": "Bulthaup",
+        "citations": 1
+      }
+    ]
+  }
+]

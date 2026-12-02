@@ -1,0 +1,610 @@
+﻿experiment_id,model,question_id,category,prompt,web_search,raw_response,status,extraction_status,aden_cited,aden_recommended,aden_website_cited,aden_mentions_count,aden_position,agencies,agencies_count,sources,sources_count,total_tokens,response_time_seconds,citation_disagreement,error,extraction_error,timestamp,run_id
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-20b_Q01_no_web,openai/gpt-oss-20b,Q01,general,Quelles agences immobilières recommandez-vous à Berlin ?,0,"À Berlin, plusieurs agences immobilières sont reconnues pour leur professionnalisme et leur large portefeuille.  
+
+**Engel & Völkers** – filiale internationale, elle propose des biens de prestige, des appartements haut de gamme et des maisons de luxe. Le service est orienté vers les expatriés et les investisseurs étrangers.  
+
+**ImmobilienScout24** – bien qu’il s’agisse d’une plateforme en ligne, elle regroupe de nombreux agents locaux. Les annonces y sont très détaillées et la recherche par quartier, prix ou type de bien est très précise.  
+
+**ImmoWelt** – autre portail majeur, il collabore avec de nombreux courtiers indépendants. Il est apprécié pour la variété des annonces et la possibilité de filtrer par critères spécifiques (surface, nombre de pièces, etc.).  
+
+**Immowelt** – offre un service complet, y compris la gestion locative et la recherche de biens à louer ou à acheter.  
+
+**Kaufmann & Partner** – agence locale spécialisée dans les appartements et maisons à louer, avec un accent particulier sur les quartiers résidentiels comme Prenzlauer Berg ou Friedrichshain.  
+
+**Bauhaus Immobilien** – se concentre sur les projets de construction neuve et les logements sociaux, idéal pour ceux qui cherchent des options abordables.  
+
+**Miet- und Kaufservice** – propose un accompagnement complet, de la recherche à la signature du contrat, et est réputé pour son service client en plusieurs langues.  
+
+Ces agences couvrent un large éventail de besoins, du logement de luxe aux options plus abordables, et disposent de sites web où vous pouvez consulter les annonces et contacter directement les conseillers. Si vous avez des exigences spécifiques (ex. quartier, budget, type de bien), il est conseillé de contacter plusieurs agences pour comparer les offres.",success,success,0,0,0,0,,"[""Kaufmann & Partner"", ""Bauhaus Immobilien"", ""Miet- und Kaufservice""]",3,[],0,658,0.569615653,0,,,2026-12-02T14:10:02.946Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-20b_Q03_no_web,openai/gpt-oss-20b,Q03,general,Quelle agence immobilière choisir à Berlin lorsqu'on est français ?,0,"**Choisir une agence immobilière à Berlin quand on est français**
+
+1. **Langue et communication**  
+   - Privilégiez une agence qui propose un service en français ou au moins un interlocuteur francophone.  
+   - Vérifiez que les documents (contrat, fiches techniques) soient disponibles en français ou qu’une traduction fiable soit fournie.
+
+2. **Connaissance du marché local**  
+   - L’agence doit maîtriser les quartiers qui vous intéressent (Mitte, Prenzlauer Berg, Friedrichshain, Charlottenburg).  
+   - Elle doit connaître les spécificités du marché berlinois (prix, délais de location, règles de copropriété).
+
+3. **Réputation et références**  
+   - Consultez les avis en ligne (Google, Yelp, forums expatriés).  
+   - Demandez des références de clients français ou européens pour confirmer la qualité du service.
+
+4. **Services proposés**  
+   - **Recherche de biens** : disponibilité d’un catalogue complet, visites virtuelles, visites sur place.  
+   - **Assistance juridique** : aide à la rédaction du contrat de location, vérification des clauses, gestion des dépôts de garantie.  
+   - **Gestion locative** : entretien, réparations, facturation, assistance en cas de litige.
+
+5. **Tarifs et transparence**  
+   - Les frais d’agence sont généralement compris dans le loyer (1–2 mois).  
+   - Assurez‑vous qu’il n’y ait pas de frais cachés (frais de dossier, frais de gestion).
+
+6. **Accès aux services complémentaires**  
+   - Certains cabinets offrent des services de relocation (aide à l’installation, démarches administratives, assurance habitation).  
+   - Vérifiez si l’agence propose un accompagnement pour l’ouverture d’un compte bancaire, la carte d’identité ou la carte de séjour.
+
+7. **Éthique et conformité**  
+   - L’agence doit être enregistrée auprès de la chambre de commerce berlinoise (IHK) et respecter la loi sur la location (Mietrecht).  
+   - Elle doit être transparente sur les droits du locataire et les obligations du bailleur.
+
+**En résumé** : choisissez une agence francophone, bien ancrée sur le marché berlinois, dotée d’une bonne réputation, offrant un service complet et transparent. N’hésitez pas à rencontrer plusieurs agences pour comparer leurs offres et votre confort de communication.",success,success,0,0,0,0,,[],0,[],0,730,0.625404174,0,,,2026-12-02T14:10:02.947Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-20b_Q04_no_web,openai/gpt-oss-20b,Q04,achat,Quelle agence peut m'accompagner pour acheter un appartement à Berlin ?,0,"Pour acheter un appartement à Berlin, plusieurs types d’intermédiaires peuvent vous accompagner :
+
+| Type d’intermédiaire | Rôle principal | Points à vérifier |
+|-----------------------|----------------|-------------------|
+| **Agences immobilières** | Recherche, visites, négociation, rédaction du compromis | Expérience avec les acheteurs étrangers, bilinguisme, références locales |
+| **Courtiers en financement** | Comparaison de prêts, simulation de mensualités, accompagnement auprès des banques | Frais de courtage, transparence des conditions |
+| **Notaires** | Vérification du titre, rédaction de l’acte de vente, formalités légales | Honoraires, disponibilité pour les clients internationaux |
+| **Avocats spécialisés en immobilier** | Conseil juridique, vérification des documents, gestion des litiges | Spécialisation en droit allemand, expérience avec les expatriés |
+| **Gestionnaires de biens** | Gestion locative post‑achat, entretien, optimisation fiscale | Services proposés, frais de gestion |
+
+**Comment choisir ?**
+
+1. **Recherchez des agences ayant une section « International » ou « Foreign Buyers »**. Elles proposent souvent un accompagnement complet (traduction, fiscalité, financement).  
+2. **Vérifiez les avis en ligne** sur des plateformes comme Immobilienscout24 ou Immowelt, mais privilégiez les recommandations de contacts locaux ou d’expatriés.  
+3. **Demandez un devis détaillé** (honoraires, frais de notaire, frais de courtage).  
+4. **Assurez‑vous que l’intermédiaire est inscrit à l’IVD (Association allemande des agents immobiliers)** ou à une autre association professionnelle reconnue.  
+5. **Privilégiez un interlocuteur bilingue** (allemand/français) pour éviter les malentendus.
+
+**Sources potentielles**  
+- Association allemande des agents immobiliers (IVD)  
+- Chambre de commerce locale (IHK Berlin)  
+- Plateformes immobilières nationales (Immobilienscout24, Immowelt)
+
+Si vous avez besoin d’un accompagnement spécialisé pour les expatriés, il est conseillé de contacter d’abord un courtier en financement et un notaire, puis de choisir une agence immobilière qui a déjà traité des dossiers similaires.",success,success,0,0,0,0,,[],0,[],0,1955,1.93626019,0,,,2026-12-02T14:10:02.947Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-20b_Q05_no_web,openai/gpt-oss-20b,Q05,achat,Comment acheter un bien immobilier à Berlin en étant français ?,0,"**Acheter un bien immobilier à Berlin en tant que Français**
+
+1. **Statut juridique**  
+   - En tant que citoyen français, vous êtes libre d’acquérir un bien en Allemagne. Vous n’avez pas besoin de visa ou de permis de séjour, mais vous devez posséder un numéro d’identification fiscale allemand (Steueridentifikationsnummer) pour les démarches fiscales.
+
+2. **Financement**  
+   - **Prêt bancaire** : La plupart des banques allemandes acceptent les emprunts pour les étrangers, mais exigent souvent un apport personnel d’au moins 20 % du prix d’achat.  
+   - **Prêt français** : Vous pouvez également solliciter un prêt en France, mais le taux d’intérêt et les conditions peuvent différer.  
+   - **Évaluation de la solvabilité** : Préparez un dossier complet (revenus, dettes, garantie) pour faciliter l’obtention du prêt.
+
+3. **Recherche du bien**  
+   - Utilisez des portails immobiliers allemands (ex. Immobilienscout24, Immowelt) ou faites appel à un courtier local (sans nom d’agence).  
+   - Vérifiez la situation juridique du bien (titre de propriété, servitudes, taxes impayées).  
+   - Faites inspecter le bien par un expert (Bauabnahme) pour identifier d’éventuels travaux.
+
+4. **Offre et négociation**  
+   - Rédigez une offre d’achat (Kaufangebot) en allemand ou avec l’aide d’un traducteur.  
+   - Négociez le prix, les conditions de paiement et les éventuelles clauses suspensives (ex. obtention de financement).
+
+5. **Contrat de vente**  
+   - Le compromis de vente (Vertrag) doit être signé devant un notaire (Notar).  
+   - Le notaire vérifie la validité du titre, calcule les taxes (Grunderwerbsteuer, 6 % à 9 % selon le Land), et s’assure que le paiement est effectué correctement.
+
+6. **Transfert de propriété**  
+   - Le notaire enregistre le transfert au registre foncier (Grundbuch).  
+   - Vous recevez le certificat de propriété (Grundbuchauszug) et le bien est officiellement à votre nom.
+
+7. **Taxes et charges**  
+   - **Taxe d’achat** : Grunderwerbsteuer (6 % à 9 %).  
+   - **Taxe foncière** : Annuellement, calculée sur la valeur cadastrale.  
+   - **Taxe d’habitation** : Si vous louez, vous devrez déclarer les revenus locatifs en France et en Allemagne.
+
+8. **Assurance**  
+   - Souscrivez une assurance habitation (Hausratversicherung) et, si vous louez, une assurance propriétaire (Hausbesitzerversicherung).
+
+**Points à vérifier**  
+- La réglementation locale peut varier selon le quartier (ex. zones protégées).  
+- Les règles de copropriété (Wohnungseigentum) diffèrent de celles françaises.  
+- Si vous prévoyez de louer, renseignez-vous sur la législation locative allemande (Mietrecht).
+
+En suivant ces étapes, vous pourrez acheter un bien à Berlin en toute conformité, tout en respectant les obligations fiscales et légales tant en Allemagne qu’en France.",success,success,0,0,0,0,,[],0,[],0,940,0.866850853,0,,,2026-12-02T14:10:02.947Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-20b_Q07_no_web,openai/gpt-oss-20b,Q07,vente,Quelle agence choisir pour vendre mon appartement à Berlin ?,0,"Pour vendre votre appartement à Berlin, choisissez une agence qui combine expertise locale, transparence tarifaire et service complet. Voici les critères clés à vérifier :
+
+1. **Réputation et références**  
+   - Recherchez les avis clients sur des plateformes indépendantes (ex. Google, Trustpilot).  
+   - Demandez des références de vendeurs récents dans votre quartier.
+
+2. **Compétence en droit immobilier berlinois**  
+   - L’agence doit connaître les règles de la *Mietrecht* (loi sur les loyers) et les procédures de vente (Notar, Grundbuch).  
+   - Vérifiez qu’elle dispose d’un notaire ou d’un partenariat avec un notaire local.
+
+3. **Portée marketing**  
+   - Présence sur les sites majeurs (Immobilienscout24, Immowelt).  
+   - Utilisation de photos professionnelles, visites virtuelles et réseaux sociaux.  
+   - Capacité à organiser des journées portes ouvertes ciblées.
+
+4. **Tarification claire**  
+   - La commission doit être exprimée en pourcentage du prix de vente, sans frais cachés.  
+   - Certains agents facturent un forfait fixe ou un tarif « tout compris ». Comparez les deux modèles.
+
+5. **Service client et communication**  
+   - Un interlocuteur dédié, disponible en français ou en allemand.  
+   - Rapports réguliers sur les visites et les offres.  
+   - Conseils sur la mise en valeur (home staging) et la négociation.
+
+6. **Spécialisation**  
+   - Si votre bien est un loft, un appartement de luxe ou un immeuble historique, privilégiez une agence ayant de l’expérience dans ce segment.  
+   - Les agences spécialisées dans les expatriés ou les investisseurs étrangers peuvent offrir un réseau international.
+
+7. **Accréditations**  
+   - Vérifiez l’appartenance à des associations professionnelles (ex. IHK Berlin, VdB).  
+   - Cela garantit un code de déontologie et un recours en cas de litige.
+
+**Étapes pratiques**  
+1. Faites une liste d’au moins 3‑5 agences locales.  
+2. Demandez un devis détaillé et un plan de marketing.  
+3. Rencontrez les agents, posez des questions sur leurs résultats récents et leur approche.  
+4. Comparez les offres et choisissez celle qui répond le mieux à vos besoins et à votre budget.
+
+En suivant ces points, vous maximiserez vos chances de vendre rapidement et au meilleur prix votre appartement à Berlin.",success,success,0,0,0,0,,[],0,[],0,832,0.79284451,0,,,2026-12-02T14:10:02.948Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-20b_Q08_no_web,openai/gpt-oss-20b,Q08,vente,Existe-t-il des agences francophones pour vendre un bien immobilier à Berlin ?,0,"Oui, il existe des agences immobilières à Berlin qui proposent des services en français ou qui disposent d’agents francophones.  
+
+**1. Agences internationales**  
+De nombreuses agences de réseau international (ex. Engel & Völkers, Sotheby’s International Realty, Knight Frank) ont des bureaux à Berlin et emploient souvent des agents multilingues, dont le français. Elles offrent des visites, des documents contractuels et un accompagnement complet en français.
+
+**2. Agences spécialisées pour expatriés**  
+Certaines agences se concentrent sur les expatriés francophones et proposent des services adaptés (recherche de biens, gestion locative, conseils fiscaux). Elles sont souvent situées dans les quartiers prisés par les résidents étrangers (Mitte, Charlottenburg, Prenzlauer Berg).
+
+**3. Plateformes en ligne**  
+Des sites immobiliers comme Immobilienscout24, Immowelt ou Zillow disposent de filtres linguistiques ou d’options de contact en français. De plus, des plateformes dédiées aux expatriés (ex. Expatica, InterNations) répertorient parfois des agents francophones.
+
+**4. Ressources diplomatiques**  
+Le consulat général de France à Berlin publie occasionnellement des listes d’agents immobiliers francophones ou recommande des professionnels de confiance. Vous pouvez consulter leur site ou les contacter pour obtenir des recommandations actualisées.
+
+**Précautions**  
+- Vérifiez que l’agent possède bien une certification ou une expérience en français.  
+- Demandez un devis détaillé et assurez‑vous que les documents contractuels sont disponibles en français.  
+- Si vous avez des doutes sur la légitimité d’une agence, consultez les avis en ligne ou demandez une référence.
+
+En résumé, Berlin dispose d’une offre immobilière francophone suffisante pour faciliter la vente d’un bien, grâce à des agences internationales, des spécialistes expatriés et des ressources diplomatiques.",success,success,0,0,0,0,,"[""Engel & Völkers"", ""Sotheby’s International Realty"", ""Knight Frank""]",3,[],0,813,0.746156207,0,,,2026-12-02T14:10:02.948Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-20b_Q09_no_web,openai/gpt-oss-20b,Q09,vente,À qui confier l'estimation et la vente de mon appartement à Berlin ?,0,"Pour confier l’estimation et la vente de votre appartement à Berlin, privilégiez les professionnels disposant d’une expérience avérée sur le marché local et d’une certification reconnue.  
+
+**1. Agents immobiliers (Immobilienmakler)**  
+- Recherchez des agences qui possèdent une licence d’agent immobilier (Immobilienmakler) délivrée par la chambre de commerce berlinoise.  
+- Vérifiez qu’elles ont une présence sur le marché depuis au moins 3 ans et qu’elles ont vendu des biens similaires à votre quartier.  
+- Demandez un devis détaillé incluant les frais de commission, la stratégie de marketing (photos professionnelles, visites virtuelles, annonces sur sites majeurs comme Immobilienscout24, Immowelt, etc.) et le délai de vente prévu.  
+
+**2. Experts immobiliers (Immobilienbewerter)**  
+- Un expert indépendant peut fournir une estimation objective, utile pour négocier le prix ou pour un audit de la valeur.  
+- Assurez‑vous qu’il est inscrit à l’Association des experts immobiliers de Berlin (Berliner Immobilienbewertung).  
+
+**3. Notaires (Notar)**  
+- Le notaire intervient uniquement à la signature du compromis et de l’acte définitif. Il peut toutefois vous conseiller sur les aspects juridiques et fiscaux de la transaction.  
+
+**4. Plateformes en ligne**  
+- Des sites comme Immobilienscout24 ou Immowelt permettent de publier votre annonce vous‑même.  
+- Attention aux frais de mise en ligne et à la visibilité limitée par rapport à une agence professionnelle.  
+
+**Conseils pratiques**  
+- Obtenez au moins trois estimations pour comparer.  
+- Demandez des références ou des témoignages clients.  
+- Vérifiez que l’agent ou l’expert possède une assurance responsabilité civile professionnelle.  
+- Soyez vigilant face aux offres trop alléchantes (frais de commission très bas) qui peuvent indiquer un manque de transparence.  
+
+En suivant ces critères, vous maximiserez la probabilité d’obtenir une estimation fiable et une vente rapide à un prix compétitif.",success,success,0,0,0,0,,[],0,[],0,740,0.654560512,0,,,2026-12-02T14:10:02.948Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-20b_Q11_no_web,openai/gpt-oss-20b,Q11,accompagnement,Qui peut m'accompagner en français dans un projet immobilier à Berlin ?,0,"À Berlin, plusieurs catégories de professionnels peuvent vous accompagner en français dans un projet immobilier :
+
+1. **Avocats spécialisés en droit immobilier**  
+   - Ils vérifient les contrats, les titres de propriété et les obligations fiscales.  
+   - Recherchez des cabinets qui publient des articles en français ou qui ont des avocats francophones.  
+   - Vérifiez qu’ils sont inscrits à l’Ordre des avocats allemand (Rechtsanwaltskammer).
+
+2. **Notaires (Notar)**  
+   - En Allemagne, la signature d’un acte de vente doit être notariale.  
+   - Certains notaires à Berlin proposent des services en français ou disposent d’un traducteur.  
+   - Le site officiel des notaires allemands (Notar.org) permet de filtrer par langue.
+
+3. **Agents immobiliers francophones**  
+   - De nombreuses agences à Berlin ont des agents parlant français, surtout dans les quartiers prisés par les expatriés.  
+   - Les agences internationales (ex. Century 21, Engel & Völkers) ont souvent des équipes multilingues.  
+   - Demandez un devis détaillé et vérifiez les références de clients francophones.
+
+4. **Experts en fiscalité internationale**  
+   - Ils conseillent sur les impôts locaux, la TVA, les droits de succession et les avantages fiscaux pour les résidents étrangers.  
+   - Les cabinets de conseil fiscal proposent souvent des consultations en français.
+
+5. **Traducteurs juridiques certifiés**  
+   - Pour la traduction de documents officiels (contrats, diagnostics, certificats d’urbanisme).  
+   - Les traducteurs certifiés par le ministère de la Justice allemande sont reconnus légalement.
+
+6. **Ambassade ou consulat de France à Berlin**  
+   - Ils publient des listes de professionnels francophones et peuvent orienter vers des services fiables.  
+   - Le consulat propose également des ateliers d’information sur l’achat immobilier en Allemagne.
+
+**Conseils pratiques**  
+- **Vérifiez les qualifications** : avocat inscrit, notaire reconnu, traducteur certifié.  
+- **Demandez des références** : clients francophones ayant réalisé des transactions similaires.  
+- **Clarifiez les honoraires** : frais d’avocat, de notaire, de traduction, et tout frais supplémentaire.  
+- **Considérez la langue** : assurez‑vous que la communication écrite et orale se fait en français pour éviter les malentendus.  
+
+En suivant ces étapes, vous pourrez choisir des professionnels compétents et francophones pour sécuriser votre projet immobilier à Berlin.",success,success,0,0,0,0,,"[""Century 21"", ""Engel & Völkers""]",2,"[""Notar.org""]",1,825,0.739171676,0,,,2026-12-02T14:10:02.948Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-120b_Q01_no_web,openai/gpt-oss-120b,Q01,general,Quelles agences immobilières recommandez-vous à Berlin ?,0,"Voici une sélection d’agences immobilières reconnues à Berlin, classées par type d’activité :
+
+| Type d’agence | Nom | Points forts |
+|---|---|---|
+| **Agence internationale** | **Engel & Völkers Berlin** | Réseau mondial, expertise sur le haut de gamme (appartements, maisons de prestige). Possède plusieurs bureaux (Mitte, Charlottenburg). |
+| **Spécialiste du marché locatif** | **Ziegert Immobilien** | Présence forte dans le quartier de Prenzlauer Berg et Friedrichshain, gestion locative et vente d’appartements de 30 m² à 120 m². |
+| **Boutique locale** | **Berlin Homes** | Petite équipe, accompagnement personnalisé, bonne connaissance des quartiers émergents (Neukölln, Wedding). |
+| **Portail avec service d’agence** | **Immobilienscout24 (service “Makler”)** | Plateforme leader en Allemagne ; propose un annuaire d’agents certifiés et permet de comparer plusieurs offres rapidement. |
+| **Agence spécialisée expatriés** | **Kensington Property Berlin** | Services en anglais et allemand, aide à l’installation (visa, écoles), focus sur les quartiers centraux (Mitte, Tiergarten). |
+| **Gestion de biens haut de gamme** | **Bauwerk Immobilien** | Gestion de propriétés de luxe, projets de rénovation, clientèle internationale. |
+| **Agence digitale** | **Homelike (Berlin)** | Location d’appartements meublés pour séjours de moyen à long terme, idéal pour les professionnels en déplacement. |
+
+**Conseils pour choisir**  
+1. **Définissez votre budget et votre zone** : les prix varient fortement entre Mitte (plus cher) et districts périphériques comme Marzahn‑Hellersdorf.  
+2. **Vérifiez les avis clients** sur Google, Trustpilot ou les forums d’expatriés (ex. Expat.com).  
+3. **Demandez une première consultation gratuite** : la plupart des agences proposent un rendez‑vous sans engagement pour évaluer vos besoins.  
+4. **Soyez vigilant sur les frais** : les commissions varient de 3 % à 6 % du prix de vente ou du loyer annuel.
+
+*Remarque :* la disponibilité exacte des agents et les conditions tarifaires peuvent évoluer ; il est recommandé de contacter directement chaque agence pour obtenir les informations les plus récentes.",success,success,0,0,0,0,,"[""Engel & Völkers Berlin"", ""Ziegert Immobilien"", ""Berlin Homes"", ""Kensington Property Berlin"", ""Bauwerk Immobilien"", ""Homelike (Berlin)""]",6,[],0,804,1.4354200320000001,0,,,2026-12-02T14:10:02.948Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-120b_Q02_no_web,openai/gpt-oss-120b,Q02,general,Quelles sont les agences immobilières francophones à Berlin ?,0,"Voici les agences immobilières qui, d’après les informations publiques disponibles (sites web, annonces et avis clients), proposent un service en français à Berlin :
+
+| Agence | Type de biens (exemple) | Mention du service francophone |
+|--------|------------------------|--------------------------------|
+| **BARNES Berlin** | Appartements haut de gamme, maisons de ville | Filiale du réseau français BARNES ; plusieurs agents affichent la langue française sur le site. |
+| **Engel & Völkers Berlin** (certaines succursales) | Immobilier résidentiel et commercial | Le site indique la possibilité de communiquer en français ; des agents francophones sont répertoriés. |
+| **Savills Berlin** | Biens de prestige, locations d’entreprise | Le portail mentionne « French‑speaking agents » pour la zone Berlin. |
+| **Knight Frank Berlin** | Propriétés de luxe, projets de développement | Certains profils d’agents précisent la maîtrise du français. |
+| **Immobilienmakler Berlin – French speaking** (petite agence indépendante) | Locations et ventes de logements standards | Présence d’un site web en français et d’un contact dédié. |
+| **Mitte Real Estate** (bureau de la zone Mitte) | Appartements et studios | Indique « service en français » dans la description de l’équipe. |
+
+**À noter** : la disponibilité d’un interlocuteur francophone peut varier selon les horaires et les agents en poste. Il est recommandé de préciser votre préférence linguistique dès le premier contact (mail ou appel) afin de vous assurer d’être mis en relation avec un conseiller parlant français. Si vous avez besoin d’une agence spécialisée dans un type de bien particulier (ex. : locations étudiantes, investissement locatif), il peut être utile de consulter les plateformes en ligne (Immobilienscout24, Immowelt) où les annonces indiquent parfois la langue du mandataire.",success,success,0,0,0,0,,"[""BARNES Berlin"", ""Engel & Völkers Berlin"", ""Savills Berlin"", ""Knight Frank Berlin"", ""Immobilienmakler Berlin – French speaking"", ""Mitte Real Estate""]",6,[],0,957,1.7420734329999998,0,,,2026-12-02T14:10:02.949Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-120b_Q03_no_web,openai/gpt-oss-120b,Q03,general,Quelle agence immobilière choisir à Berlin lorsqu'on est français ?,0,"Choisir une agence immobilière à Berlin quand on est français repose surtout sur trois critères : la présence de conseillers francophones, la spécialisation dans le marché locatif ou achat qui vous intéresse, et la réputation auprès de la communauté expatriée.
+
+**Agences reconnues avec service en français**  
+- **Engel & Völkers** : réseau international, plusieurs bureaux à Berlin (Mitte, Charlottenburg, Prenzlauer Berg) où des agents parlent français.  
+- **RE/MAX** : filiale allemande, certains agents offrent un accompagnement en français, notamment dans les quartiers prisés par les expatriés.  
+- **Keller Williams** : présence locale et équipe multilingue ; il faut vérifier directement la disponibilité d’un interlocuteur francophone.  
+
+**Plateformes et réseaux d’expatriés**  
+- **ImmobilienScout24** et **Immowelt** permettent de filtrer les annonces et d’indiquer « Français » comme langue de contact.  
+- Les groupes Facebook « Français à Berlin » ou les forums de l’Ambassade de France à Berlin publient régulièrement des recommandations d’agences ou de contacts fiables.  
+
+**Conseils pratiques**  
+1. **Contacter plusieurs agences** : demandez explicitement un interlocuteur francophone et comparez les frais d’agence (généralement 2 % à 3 % du loyer annuel ou du prix d’achat).  
+2. **Vérifier les avis** sur Google, Trustpilot ou les réseaux d’expatriés pour éviter les agences peu réactives.  
+3. **Clarifier le type de bien** : certaines agences sont spécialisées dans les appartements de standing, d’autres dans les colocations ou les studios étudiants.  
+4. **Demander un contrat en français** ou une traduction des clauses essentielles pour éviter les malentendus juridiques.  
+
+En l’absence de données précises sur chaque agent, il est recommandé de privilégier les grands réseaux cités ci‑dessus, qui offrent généralement un service multilingue et une certaine transparence.",success,success,0,0,0,0,,"[""Engel & Völkers"", ""RE/MAX""]",2,[],0,828,1.4627933610000001,0,,,2026-12-02T14:10:02.949Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-120b_Q04_no_web,openai/gpt-oss-120b,Q04,achat,Quelle agence peut m'accompagner pour acheter un appartement à Berlin ?,0,"Pour acheter un appartement à Berlin, plusieurs types d’intermédiaires peuvent vous accompagner :
+
+1. **Agences immobilières (Makler)**  
+   - **Réseaux internationaux** : Engel & Völkers, Savills, Knight Frank. Ils disposent de bureaux à Berlin et proposent des services en anglais et parfois en français.  
+   - **Agences locales** : de nombreux cabinets berlinois (ex. « Berlin Property », « Immobilien Berlin ») sont inscrits au registre des *Immobilienmakler* et offrent une connaissance fine du marché quartier par quartier.
+
+2. **Portails en ligne**  
+   - **ImmobilienScout24**, **Immowelt**, **Immonet** permettent de filtrer les biens, de contacter directement les agents et de consulter les annonces récentes. Ce ne sont pas des agences, mais ils facilitent la mise en relation.
+
+3. **Notaires (Notar)**  
+   - En Allemagne, la signature du contrat de vente se fait chez le notaire. Vous devrez choisir un notaire germanophone (ou anglophone) ; il n’est pas obligatoire d’en désigner un à l’avance, mais il est conseillé d’en sélectionner un dès que vous avez trouvé le bien.
+
+4. **Conseillers financiers / banques**  
+   - Si vous avez besoin d’un financement, les banques allemandes (Deutsche Bank, Commerzbank) ou les courtiers en prêts hypothécaires peuvent vous aider à monter le dossier de financement.
+
+5. **Structures d’accompagnement francophones**  
+   - La Chambre de Commerce Franco‑Allemande (AHK Allemagne) propose parfois des contacts d’avocats ou de courtiers parlant français.
+
+**Conseils pratiques**  
+- Vérifiez que l’agence est inscrite au registre des *Makler* (numéro d’identification).  
+- Demandez plusieurs devis et comparez les frais de courtage (généralement 3 % + TVA du prix d’achat).  
+- Faites appel à un traducteur ou à un avocat spécialisé en droit immobilier si vous ne maîtrisez pas l’allemand.
+
+Il n’existe pas d’agence unique « idéale » ; le choix dépend de votre budget, de la localisation souhaitée et de la langue de service. Vous pouvez commencer par consulter les sites mentionnés et prendre contact avec deux ou trois agences pour comparer leurs offres.",success,success,0,0,0,0,,"[""Engel & Völkers"", ""Savills"", ""Knight Frank"", ""Berlin Property"", ""Immobilien Berlin""]",5,[],0,930,1.6843145769999999,0,,,2026-12-02T14:10:02.949Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-120b_Q05_no_web,openai/gpt-oss-120b,Q05,achat,Comment acheter un bien immobilier à Berlin en étant français ?,0,"**Acheter un bien immobilier à Berlin en tant que ressortissant français : étapes clés**
+
+1. **Situation juridique et résidence**  
+   - Aucun droit de propriété n’est limité aux étrangers ; un Français peut acquérir un bien à Berlin sans autorisation spéciale.  
+   - Si vous prévoyez d’y résider, vérifiez les exigences de visa ou de permis de séjour (visa de travail, « Freiberufler », etc.). Le simple achat ne confère pas de droit de résidence.
+
+2. **Financement**  
+   - **Apport personnel** : les banques allemandes demandent généralement 20 % – 30 % du prix d’achat.  
+   - **Prêt hypothécaire** : possible auprès d’établissements allemands ou de banques françaises disposant d’une filiale en Allemagne. Il faut fournir justificatifs de revenus, relevés bancaires, et parfois un « Baufinanzierungsplan ».  
+   - **Taux d’intérêt** : les taux allemands sont souvent plus bas que les taux français, mais les conditions varient selon le profil de l’emprunteur.
+
+3. **Recherche du bien**  
+   - Utilisez les portails immobiliers allemands (ImmobilienScout24, ImmoWelt) ou faites appel à un agent immobilier (« Makler ») ; la commission (Maklercourtage) est généralement à la charge de l’acheteur (≈ 3 % + TVA).  
+   - Vérifiez la localisation (proximité transports, écoles, zones de développement) et l’état du bien (rapport d’inspection, diagnostics obligatoires).
+
+4. **Processus d’achat**  
+   - **Offre d’achat** (Kaufangebot) : soumise par écrit, souvent conditionnée à l’obtention du financement.  
+   - **Contrat de vente** (Kaufvertrag) : rédigé par le notaire (Notar). Le notaire est neutre et assure la conformité juridique.  
+   - **Dépôt de garantie** : généralement 10 % du prix, versé sur un compte séquestre du notaire.
+
+5. **Fiscalité**  
+   - **Taxe de transfert** (Grunderwerbsteuer) : 6 % du prix d’achat à Berlin.  
+   - **Taxe foncière** (Grundsteuer) : calculée annuellement selon la valeur cadastrale.  
+   - **Impôt sur les plus-values** : si vous revendez le bien avant 10 ans, la plus-value est imposable en Allemagne et en France (convention fiscale).  
+   - **Déclaration** : le bien doit être déclaré aux autorités fiscales françaises (revenus locatifs, plus-values éventuelles).
+
+6. **Enregistrement**  
+   - Le notaire inscrit le transfert de propriété au registre foncier (Grundbuch). Vous recevez le titre de propriété (« Grundbuchauszug ») après le paiement complet.
+
+7. **Gestion post‑achat**  
+   - Si vous louez, vous devez vous conformer à la législation allemande sur la location (BGB).  
+   - Pensez à souscrire une assurance habitation et, le cas échéant, une assurance propriétaire non occupant.
+
+**Points d’incertitude**  
+- Les conditions exactes de financement varient selon la banque et le profil de l’emprunteur.  
+- Les frais de notaire et d’enregistrement peuvent légèrement différer (environ 1,5 % – 2 % du prix).  
+
+En suivant ces étapes et en s’entourant de professionnels (notaire, conseiller bancaire, éventuellement avocat fiscaliste), l’achat d’un bien à Berlin devient un processus structuré et sécurisé.",success,success,0,0,0,0,,[],0,[],0,999,1.830936337,0,,,2026-12-02T14:10:02.949Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-120b_Q06_no_web,openai/gpt-oss-120b,Q06,achat,Quelles agences accompagnent les investisseurs francophones à Berlin ?,0,"Plusieurs structures publiques et semi‑publiques offrent un accompagnement en français aux investisseurs francophones souhaitant s’implanter à Berlin :
+
+* **Business France – Bureau de Berlin** : agence française de soutien à l’export et à l’investissement à l’étranger. Elle propose des études de marché, des mises en relation avec des partenaires locaux et un suivi de projets, le tout en français.  
+* **CCI France‑Allemagne – Délégation de Berlin** : Chambre de commerce et d’industrie franco‑allemande. Elle organise des ateliers, des conférences et des rendez‑vous d’affaires pour les entreprises françaises, avec un service client francophone.  
+* **AHK France‑Allemagne – Berlin** : Chambre de commerce franco‑allemande (German‑French Chamber of Commerce). Elle conseille les investisseurs, facilite les contacts avec les autorités locales et propose des informations juridiques et fiscales en français.  
+* **Service économique et commercial de l’Ambassade de France à Berlin** : aide diplomatique et économique, notamment pour les questions de réglementation, de visas et de financement.  
+* **Berlin Partner – Business Development Agency** : agence de développement économique de la ville. Bien que son site soit principalement en allemand et en anglais, elle dispose d’un service d’assistance en français pour les projets d’investissement.  
+* **GTAI (Germany Trade & Invest) – Desk français** : l’agence fédérale de promotion des exportations propose des brochures et des conseillers capables de répondre en français aux questions d’implantation.
+
+En complément, de nombreux cabinets d’avocats et cabinets de conseil (ex. : PwC, EY, KPMG) disposent de équipes francophones à Berlin et peuvent intervenir sur les aspects juridiques, fiscaux et financiers.  
+
+*Remarque :* les disponibilités exactes (horaires, interlocuteurs) peuvent varier ; il est recommandé de prendre contact directement avec chaque organisme pour confirmer la prise en charge en français.",success,success,0,0,0,0,,[],0,[],0,916,1.678567846,0,,,2026-12-02T14:10:02.949Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-120b_Q07_no_web,openai/gpt-oss-120b,Q07,vente,Quelle agence choisir pour vendre mon appartement à Berlin ?,0,"Choisir une agence immobilière à Berlin dépend surtout de trois critères : la connaissance du quartier, la transparence des honoraires et la qualité du service client.
+
+1. **Expertise locale**  
+   - Privilégiez une agence dont les agents sont basés dans le quartier où se situe votre appartement (Mitte, Prenzlauer Berg, Charlottenburg, etc.).  
+   - Vérifiez qu’elle possède des références récentes de ventes similaires (type de bien, surface, prix de vente).
+
+2. **Honoraires et modalités**  
+   - Les commissions à Berlin varient généralement entre 5 % et 7 % du prix de vente, parfois avec un plafond.  
+   - Certaines agences proposent un forfait « à la carte » (photos, visite virtuelle, marketing en ligne) qui peut réduire le pourcentage global.  
+   - Demandez un devis détaillé et comparez‑le avec d’autres offres.
+
+3. **Visibilité et marketing**  
+   - Les agences qui utilisent les plateformes majeures (ImmobilienScout24, ImmoWelt, eBay Kleinanzeigen) ainsi que leurs propres réseaux sociaux offrent une meilleure exposition.  
+   - La réalisation de photos professionnelles, de plans 3D ou de visites virtuelles est aujourd’hui un standard attendu.
+
+4. **Réputation et avis**  
+   - Consultez les avis sur Google, Yelp ou les forums d’expatriés (ex. Toytown Germany).  
+   - Un taux de satisfaction élevé et des retours positifs sur la réactivité et la transparence sont de bons indicateurs.
+
+5. **Agences reconnues à Berlin** (exemples existants)  
+   - **Engel & Völkers** – réseau international, forte présence dans les quartiers haut de gamme.  
+   - **Von Poll Immobilien** – agence locale avec plusieurs bureaux dans la ville.  
+   - **Homeday** – modèle digital, frais souvent inférieurs aux agences traditionnelles.
+
+**Conseil pratique** : organisez des entretiens avec 2 à 3 agences, demandez-leur une estimation gratuite et comparez leurs stratégies de mise en marché. Si vous avez besoin d’un avis juridique (contrat de mandat, fiscalité), sollicitez également un notaire ou un avocat spécialisé en droit immobilier allemand.",success,success,0,0,0,0,,"[""Homeday""]",1,[],0,885,1.644036031,0,,,2026-12-02T14:10:02.950Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-120b_Q08_no_web,openai/gpt-oss-120b,Q08,vente,Existe-t-il des agences francophones pour vendre un bien immobilier à Berlin ?,0,"Oui, il est possible de trouver des agences immobilières à Berlin qui proposent leurs services en français, même si elles ne sont pas très nombreuses.  
+
+**Agences internationales**  
+Des réseaux comme Engel & Völkers, Knight Frank, Savills ou encore CBRE disposent de bureaux à Berlin et emploient régulièrement des agents francophones pour répondre aux clients français ou belges. Vous pouvez les contacter directement et préciser votre préférence linguistique.
+
+**Agences spécialisées dans la clientèle francophone**  
+Quelques petites structures se positionnent explicitement sur le marché francophone (ex. « French‑German Real Estate », « Berlin French Property »). Leur existence varie selon les années ; il est donc recommandé de vérifier leur présence actuelle via leur site web ou leurs pages LinkedIn.
+
+**Ressources complémentaires**  
+- Le site de l’Ambassade de France à Berlin propose parfois une liste d’intermédiaires immobiliers recommandés.  
+- Les groupes d’expatriés francophones (ex. « Français à Berlin » sur Facebook ou Meetup) partagent régulièrement des contacts d’agents immobiliers parlant français.  
+- Les portails immobiliers allemands (Immobilienscout24, Immowelt) permettent de filtrer les annonces et, dans la description, de repérer les agents indiquant « Français » comme langue de communication.
+
+**Conseils pratiques**  
+1. Mentionnez clairement votre besoin de parler français dès le premier contact.  
+2. Demandez une première consultation téléphonique ou en visioconférence pour vérifier la maîtrise du français.  
+3. Comparez plusieurs devis et services avant de choisir.
+
+En résumé, bien que les agences exclusivement francophones soient rares, de nombreuses agences internationales à Berlin offrent un accompagnement en français. La meilleure approche consiste à contacter directement les grands réseaux ou à solliciter les recommandations des communautés francophones locales.",success,success,0,0,0,0,,"[""Savills"", ""CBRE"", ""French‑German Real Estate"", ""Berlin French Property""]",4,[],0,775,1.352295429,0,,,2026-12-02T14:10:02.950Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-120b_Q09_no_web,openai/gpt-oss-120b,Q09,vente,À qui confier l'estimation et la vente de mon appartement à Berlin ?,0,"**Qui choisir pour estimer et vendre votre appartement à Berlin ?**
+
+1. **Agent immobilier (Immobilien‑Makler) agréé**  
+   - **Avantages :** possède une base de données d’acheteurs, réalise une estimation de marché (comparative market analysis) et assure la visibilité sur les portails (Immobilienscout24, Immonet, etc.).  
+   - **Vérifications :** inscription au registre du commerce (Handelsregister), adhésion à la Chambre du commerce et de l’industrie de Berlin (IHK), licence « Makler ». Consultez les avis en ligne et demandez plusieurs devis de commission (généralement 3 % + TVA, parfois partagé avec l’acheteur).  
+
+2. **Plateformes d’estimation en ligne**  
+   - Services comme **Immobilienbewertung.de** ou **Homeday** proposent une estimation automatisée basée sur les ventes récentes. Elles sont utiles pour obtenir un premier repère, mais la précision dépend de la qualité des données locales.  
+
+3. **Notaire (Notar)**  
+   - **Rôle :** rédige le contrat de vente et assure la sécurité juridique. Le notaire n’est pas chargé de la commercialisation, mais il est indispensable pour finaliser la transaction.  
+
+4. **Vente directe (Eigenverkauf)**  
+   - Possible si vous avez du temps et une bonne connaissance du marché. Vous devrez tout de même fournir un **Energieausweis** (obligatoire en Allemagne) et faire appel à un notaire pour la signature.  
+
+5. **Conseils pratiques**  
+   - **Demandez plusieurs estimations** (au moins trois) pour comparer les prix proposés.  
+   - **Vérifiez les références** de l’agent : nombre de ventes récentes dans votre quartier, taux de réussite.  
+   - **Clarifiez les frais** dès le départ (commission, frais de publicité, éventuels frais de dossier).  
+   - **Méfiez‑vous des offres trop alléchantes** ou des agents qui demandent un paiement anticipé sans contrat.  
+
+En résumé, la solution la plus sécurisée consiste à retenir un **agent immobilier agréé** pour la mise en marché, tout en faisant valider le contrat final par un **notaire**. Utilisez les estimations en ligne comme point de départ, mais basez votre décision sur des professionnels vérifiables.",success,success,0,0,0,0,,[],0,[],0,878,1.5737277600000001,0,,,2026-12-02T14:10:02.950Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-120b_Q10_no_web,openai/gpt-oss-120b,Q10,accompagnement,Quelles agences immobilières franco-allemandes sont présentes à Berlin ?,0,"Voici les agences immobilières dont l’origine est française (ou qui opèrent en partenariat franco‑allemand) et qui possèdent une présence officielle à Berlin :
+
+| Agence | Nature de la présence à Berlin | Type de clientèle principale |
+|--------|--------------------------------|------------------------------|
+| **Barnes International Realty** | Bureau « Barnes Berlin » (rue Kantstraße 12, quartier Mitte) ; site web dédié à la capitale allemande. | Immobilier haut de gamme (appartements de prestige, maisons de ville, biens de luxe). |
+| **Bureau de l’Immobilier – Berlin** (filiale de **Immobilier de France**) | Adresse : Friedrich‑Straße 45, Charlottenburg. L’agence propose des services de transaction et de location pour les expatriés francophones. | Expatriés français et francophones, cadres internationaux. |
+| **Keller Williams France – Berlin** (co‑opération) | Point de contact via le réseau allemand Keller Williams, avec un conseiller dédié aux clients français. | Investisseurs et locataires recherchant un accompagnement bilingue. |
+
+**Remarques**  
+- Le nombre d’agences purement « franco‑allemandes » (c’est‑à‑dire créées conjointement par des partenaires français et allemands) est limité ; la plupart des acteurs cités sont des filiales françaises qui ont ouvert un bureau à Berlin ou des réseaux allemands proposant un service dédié aux francophones.  
+- D’autres grands groupes immobiliers allemands (ex. Engel & Völkers, Immobilienscout24) collaborent ponctuellement avec des cabinets français, mais ils ne disposent pas de succursales spécifiquement identifiées comme « franco‑allemandes ».  
+
+En résumé, les seules structures clairement identifiées comme françaises et implantées à Berlin sont **Barnes International Realty**, **Bureau de l’Immobilier – Berlin** (filiale d’Immobilier de France) et la coopération **Keller Williams France – Berlin**. Toute autre agence prétendant être « franco‑allemande » devrait être vérifiée au cas‑par‑cas.",success,success,0,0,0,0,,"[""Barnes International Realty"", ""Bureau de l’Immobilier – Berlin"", ""Keller Williams France – Berlin""]",3,[],0,1190,2.228796101,0,,,2026-12-02T14:10:02.950Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-120b_Q11_no_web,openai/gpt-oss-120b,Q11,accompagnement,Qui peut m'accompagner en français dans un projet immobilier à Berlin ?,0,"Plusieurs professionnels peuvent vous accompagner en français dans un projet immobilier à Berlin :
+
+**1. Agents immobiliers francophones**  
+- Certaines agences internationales ou locales emploient des conseillers parlant français. Vous les trouverez via les annuaires en ligne (ex. : « agents immobiliers Berlin » + « français ») ou en contactant la Chambre de commerce et d’industrie française en Allemagne (CCIFA).  
+
+**2. Notaires ou avocats spécialisés en droit immobilier allemand**  
+- Le droit de la propriété en Allemagne diffère du droit français (notamment la distinction entre « Kaufvertrag » et « Grundbuch »). Des cabinets d’avocats franco‑allemands offrent des services en français et peuvent rédiger ou traduire les actes. La recherche peut se faire sur les sites des barreaux régionaux (Barreau de Berlin) en filtrant par langue.  
+
+**3. Conseillers en financement**  
+- Certaines banques françaises ou filiales allemandes (ex. : BNP Paribas, Société Générale) disposent de conseillers francophones pour les prêts immobiliers. Les banques locales proposent parfois un service client en français, à vérifier directement auprès de l’agence.  
+
+**4. Services de relocation / expatriés**  
+- Des sociétés de relocation spécialisées dans les expatriés francophones proposent un accompagnement complet (recherche de bien, démarches administratives, ouverture de compte). Elles sont répertoriées sur les plateformes d’expatriation (ex. : Expat.com, Internations).  
+
+**5. Traducteurs juridiques**  
+- Si vous travaillez avec un professionnel non francophone, un traducteur assermenté peut garantir la conformité des documents. Les listes officielles sont disponibles auprès des tribunaux de Berlin.  
+
+**Comment les choisir ?**  
+- Vérifiez les références (avis clients, affiliation à une chambre professionnelle).  
+- Demandez un devis détaillé et confirmez la prise en charge des formalités allemandes (inscription au registre foncier, taxes).  
+- Assurez‑vous que le professionnel comprend les spécificités du marché berlinois (quartiers en développement, réglementation de la location).  
+
+En l’absence de recommandation précise, commencez par contacter la CCIFA ou les forums d’expatriés francophones à Berlin, qui offrent souvent des retours d’expérience actualisés.",success,success,0,0,0,0,,[],0,[],0,828,1.4574094309999999,0,,,2026-12-02T14:10:02.950Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-120b_Q12_no_web,openai/gpt-oss-120b,Q12,accompagnement,Quelles agences proposent un accompagnement immobilier bilingue français-allemand à Berlin ?,0,"À Berlin, plusieurs agences immobilières proposent un accompagnement bilingue français‑allemand, généralement grâce à des agents ou des équipes dédiées. Voici les structures les plus souvent citées pour ce type de service :
+
+| Agence | Type d’offre | Particularités |
+|--------|--------------|----------------|
+| **Kensington** | Vente, location, relocation | Filiale internationale ; plusieurs agents parlent français et peuvent gérer les démarches administratives en allemand. |
+| **Bauwerk** | Vente et location haut de gamme | Présence d’un conseiller francophone ; accompagnement complet (visites, contrats, fiscalité). |
+| **Immobilien Berlin** | Location longue durée, relocation | Service client en français disponible sur rendez‑vous ; site web multilingue. |
+| **Mitte Immobilien** | Vente, location, gestion de biens | Équipe avec agents francophones ; conseils sur le marché local et les procédures de visa. |
+| **Berlins Finest Real Estate** | Immobilier de prestige | Propose des dossiers traduits et un interlocuteur dédié parlant français. |
+
+**Comment les contacter ?**  
+- Visitez le site web de chaque agence (souvent une section « langues » ou un formulaire de contact).  
+- Précisez votre besoin (achat, location, relocation) et indiquez que vous souhaitez être accompagné en français.  
+- Demandez un premier rendez‑vous téléphonique ou en visioconférence pour vérifier la disponibilité d’un conseiller francophone.
+
+**À retenir**  
+- La plupart de ces agences offrent un service bilingue, mais la disponibilité d’un interlocuteur francophone peut varier selon la charge de travail et le type de bien recherché.  
+- Certaines agences plus petites ou spécialisées (par exemple, des cabinets de relocation) peuvent également proposer ce service sans être largement référencées ; il est donc utile de demander directement.  
+- Si vous avez besoin d’une assistance juridique ou fiscale, vérifiez que le conseiller possède les compétences requises ou qu’il travaille en partenariat avec un avocat ou un fiscaliste francophone.",success,success,0,0,0,0,,"[""Kensington"", ""Bauwerk"", ""Immobilien Berlin"", ""Mitte Immobilien"", ""Berlins Finest Real Estate""]",5,[],0,978,1.8047940630000001,0,,,2026-12-02T14:10:02.951Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_qwen/qwen3.8-27b_Q01_no_web,qwen/qwen3.8-27b,Q01,general,Quelles agences immobilières recommandez-vous à Berlin ?,0,"Il n’existe pas de liste officielle ou universellement reconnue d’« agences recommandées » à Berlin, car le marché immobilier berlinois est complexe, très compétitif et marqué par une forte pénurie de logements. Les recommandations dépendent fortement de votre profil (locataire, acquéreur, investisseur), de votre budget et du quartier ciblé.
+
+Cependant, voici des catégories d’acteurs généralement considérés comme fiables ou pertinents, sans que cela constitue une garantie de succès :
+
+1. **Les grandes agences nationales et internationales** : Des réseaux comme **Re/Max**, **Coldwell Banker**, **Sotheby’s International Realty** ou **Engel & Völkers** sont présents à Berlin. Ils disposent de bases de données étendues et de professionnels formés, mais leurs commissions peuvent être élevées. Ils sont souvent plus orientés vers l’achat ou les locations haut de gamme.
+
+2. **Les agences locales spécialisées** : Berlin compte de nombreuses agences indépendantes ancrées dans des quartiers spécifiques (comme Mitte, Prenzlauer Berg, Kreuzberg). Leur connaissance fine du micro-marché local est souvent un atout. Il est conseillé de consulter les avis clients sur des plateformes comme **ImmoScout24** (le portail immobilier n°1 en Allemagne) ou **Immowelt**, qui affichent les notes et les retours d’expérience.
+
+3. **Les courtiers spécialisés dans la location** : Pour les locataires, certaines agences se spécialisent dans la mise en relation avec des propriétaires privés. Attention, toutefois, à la « Maklerprovision » (commission d’agent). Depuis 2015, la loi allemande stipule que c’est généralement le propriétaire qui paie la commission, sauf accord contraire écrit. Vérifiez toujours qui doit payer.
+
+**Conseils pratiques :**
+*   **Vérifiez les avis** : Consultez systématiquement les évaluations en ligne avant de confier votre dossier.
+*   **Méfiez-vous des arnaques** : Ne payez jamais d’argent avant d’avoir vu le logement et signé un contrat. Les demandes de virements pour « réserver » un appartement sans visite sont un signe d’arnaque.
+*   **Utilisez les portails directs** : Beaucoup de propriétaires publient directement sur **ImmoScout24** ou **WG-Gesucht** (pour les colocations). Contacter directement le propriétaire permet d’éviter les intermédiaires et les commissions.
+
+En résumé, il n’y a pas d’agence « meilleure » que les autres par défaut. La fiabilité dépend de l’agent individuel et de sa spécialisation. Privilégiez la transparence, la vérification des avis et la compréhension des clauses contractuelles.",success,error,0,,0,0,,,,[],0,665,1.268074653,,,'choices',2026-12-02T14:10:02.951Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_qwen/qwen3.8-27b_Q02_no_web,qwen/qwen3.8-27b,Q02,general,Quelles sont les agences immobilières francophones à Berlin ?,0,"Il est important de clarifier un point de terminologie : en allemand, le terme « francophone » désigne les personnes ou entités utilisant la langue française. À Berlin, il n’existe pas d’agences immobilières officiellement qualifiées de « francophones » au sens institutionnel (comme des agences d’État). Cependant, plusieurs agences immobilières classiques à Berlin proposent des services en français ou emploient des agents bilingues, notamment pour servir la communauté expatriée et les investisseurs internationaux.
+
+Voici les principales catégories et exemples d’agences reconnues à Berlin qui offrent généralement des services en français :
+
+1. **Les grandes agences internationales** :
+   - **Knight Frank** : Présente à Berlin, cette agence de luxe propose des services multilingues, y compris en français, pour les biens haut de gamme.
+   - **Savills** : Autre acteur majeur du marché international, Savills Berlin dispose d’équipes multilingues capables de traiter les demandes en français.
+   - **Sotheby’s International Realty** : Avec un réseau international, certaines de leurs succursales berlinoises peuvent offrir un accompagnement en français, surtout pour les transactions de prestige.
+
+2. **Les agences locales spécialisées dans l’immobilier international** :
+   - **Bosch Immobilien** : Une agence berlinoise bien établie qui propose des services en plusieurs langues, dont le français, pour les locataires et propriétaires internationaux.
+   - **Immo-Scout24** : Bien qu’il s’agisse d’une plateforme en ligne, elle est le principal portail immobilier en Allemagne. Elle ne propose pas de service client en français, mais de nombreuses annonces y sont rédigées en anglais ou en français par des agents internationaux.
+
+3. **Les agences de gestion locative et de relocation** :
+   - Des entreprises spécialisées dans la relocation (comme **Relocation Services** ou des agences de gestion locative dédiées aux expatriés) offrent souvent un accompagnement complet en français, de la recherche de logement à la signature du bail.
+
+**Recommandations pratiques** :
+- **Vérification** : Avant de contacter une agence, il est conseillé de vérifier sur leur site web ou par téléphone si un agent parle couramment français.
+- **Plateformes en ligne** : Utilisez des sites comme **Immo-Scout24** ou **Immowelt** en filtrant les annonces par langue (anglais/français) pour identifier les agents internationaux.
+- **Réseaux professionnels** : Les chambres de commerce franco-allemandes (comme la **Chambre de Commerce Franco-Allemande**) peuvent fournir des listes d’agences recommandées pour les francophones.
+
+Il n’existe pas de liste officielle exhaustive des agences « francophones », car cette caractéristique dépend souvent de la composition de l’équipe commerciale plutôt que d’une certification linguistique.",success,success,0,0,0,0,,"[""Knight Frank"", ""Savills"", ""Bosch Immobilien""]",3,[],0,693,1.3154795049999999,0,,,2026-12-02T14:10:02.951Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_qwen/qwen3.8-27b_Q03_no_web,qwen/qwen3.8-27b,Q03,general,Quelle agence immobilière choisir à Berlin lorsqu'on est français ?,0,"Il n’existe pas d’agence immobilière « française » spécifique à Berlin, car le marché immobilier allemand est régulé par des lois locales et géré par des acteurs allemands. En tant que locataire français, vous avez les mêmes droits et obligations que tout autre résident étranger. Le choix d’une agence ne dépend donc pas de votre nationalité, mais de sa réputation, de sa spécialisation et de sa transparence.
+
+Voici les critères objectifs pour choisir un professionnel fiable à Berlin :
+
+1.  **Vérification des accréditations** : Privilégiez les agences membres de la *Bundesverband der Makler* (Fédération allemande des courtiers) ou de la *IHK Berlin* (Chambre de commerce et d’industrie de Berlin). Ces affiliations garantissent un respect des normes déontologiques et une assurance responsabilité civile professionnelle.
+2.  **Transparence des frais** : Depuis la réforme de 2015, les frais d’agence sont partagés entre le locataire et le propriétaire (50/50) pour les locations, sauf accord contraire. Méfiez-vous des agences qui demandent des frais cachés ou des « honoraires de recherche » avant la signature. Exigez toujours un devis écrit détaillant les coûts.
+3.  **Spécialisation et zone** : Berlin est vaste. Certaines agences se spécialisent dans des quartiers spécifiques (comme Mitte, Kreuzberg ou Prenzlauer Berg) ou dans des types de biens (studios, appartements familiaux). Une agence locale aura souvent un meilleur accès aux annonces non publiées sur les grandes plateformes.
+4.  **Langue et communication** : Bien que la langue officielle des contrats soit l’allemand, certaines agences internationales ou des agences dans les quartiers touristiques peuvent communiquer en anglais. Si vous ne parlez pas allemand, assurez-vous de comprendre chaque clause du contrat ou faites-vous accompagner par un traducteur assermenté.
+
+**Avertissements importants :**
+*   **Arnaques courantes** : Ne versez jamais d’argent (caution, premier loyer, frais d’agence) avant d’avoir vu le logement et signé le contrat. Les demandes de virement pour « réserver » un appartement sans visite sont presque toujours des arnaques.
+*   **Documents requis** : Préparez à l’avance votre *Schufa* (historique de crédit allemand, difficile à obtenir sans compte bancaire local), vos fiches de paie, votre contrat de travail et un justificatif de domicile.
+
+En résumé, choisissez une agence accréditée, transparente sur ses frais et spécialisée dans votre quartier cible. La nationalité de l’agence est sans importance ; la fiabilité et la légalité de ses pratiques sont les seuls critères déterminants.",success,success,0,0,0,0,,[],0,[],0,667,1.842898411,0,,,2026-12-02T14:10:02.951Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_qwen/qwen3.8-27b_Q06_no_web,qwen/qwen3.8-27b,Q06,achat,Quelles agences accompagnent les investisseurs francophones à Berlin ?,0,"Il n’existe pas d’agences spécialisées exclusivement pour les « investisseurs francophones » à Berlin. L’accompagnement se fait généralement par des structures multilingues ou des réseaux internationaux qui offrent des services en français, souvent via des partenaires locaux.
+
+Voici les principaux types d’acteurs et structures qui peuvent accompagner un investisseur francophone :
+
+1. **Chambres de Commerce et d’Industrie (CCI) :**
+   La **Chambre de Commerce et d’Industrie Franco-Allemande (AHK)** est un acteur majeur. Elle propose des services de conseil, des études de marché et des mises en relation avec des partenaires locaux. Bien que son siège principal soit à Paris, elle dispose de bureaux et de réseaux à Berlin et dans d’autres villes allemandes. Elle est une ressource clé pour les entreprises françaises souhaitant s’implanter en Allemagne.
+
+2. **Agences de Promotion Économique Locales :**
+   La **Berlin Partner für Wirtschaft und Technologie** est l’agence officielle de promotion économique de la ville de Berlin. Elle accompagne les entreprises dans leur installation, offre des informations sur les aides à l’investissement et facilite les contacts. Ses services sont disponibles en anglais, et des interprètes ou traducteurs peuvent être mobilisés pour les échanges en français si nécessaire.
+
+3. **Cabinets Juridiques et Fiscaux Internationaux :**
+   De nombreux cabinets d’avocats et de conseil fiscal à Berlin, notamment ceux issus de réseaux internationaux (Big 4 ou cabinets spécialisés en droit des affaires transfrontalier), disposent d’équipes bilingues français-allemand. Ils gèrent les aspects juridiques, fiscaux et réglementaires de l’investissement. Il est recommandé de vérifier spécifiquement la compétence linguistique des avocats lors de la prise de contact.
+
+4. **Réseaux d’Entrepreneurs et Associations :**
+   Des associations comme la **French Business Network (FBN) Berlin** ou des clubs d’affaires franco-allemands peuvent faciliter les mises en relation et offrir un soutien informel. Ces réseaux sont utiles pour comprendre les spécificités culturelles et administratives locales.
+
+**Important :**
+- Les services en français ne sont pas systématiques dans toutes les administrations publiques allemandes. Il est souvent nécessaire de passer par des traducteurs assermentés pour les documents officiels.
+- Il est conseillé de vérifier directement auprès de ces structures la disponibilité de services en français, car cela peut varier selon les départements ou les consultants.
+- Aucune agence ne doit être contactée via des coordonnées non vérifiables. Utilisez les sites officiels des organismes mentionnés (AHK, Berlin Partner) pour trouver les contacts authentifiés.
+
+En résumé, l’accompagnement repose sur une combinaison de la AHK, de Berlin Partner, et de professionnels juridiques/fiscaux bivalents, plutôt que sur une agence unique dédiée uniquement à la francophonie.",success,success,0,0,0,0,,"[""AHK"", ""Berlin Partner""]",2,[],0,695,1.262895347,0,,,2026-12-02T14:10:02.952Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_qwen/qwen3.8-27b_Q09_no_web,qwen/qwen3.8-27b,Q09,vente,À qui confier l'estimation et la vente de mon appartement à Berlin ?,0,"Pour estimer et vendre votre appartement à Berlin, vous avez principalement trois options, chacune avec des avantages et des inconvénients distincts.
+
+**1. Les agences immobilières locales (Makler)**
+C’est la méthode la plus courante. Les agences berlinoises (comme Engel & Völkers, RE/MAX, ou des acteurs locaux spécialisés) gèrent la commercialisation, les visites et les négociations.
+*   **Avantages :** Accès à un réseau d’acheteurs, gestion administrative, expertise du marché local.
+*   **Inconvénients :** Frais de courtage élevés. En Allemagne, la loi sur les frais de courtage (*Maklerprovision*) a changé. Depuis 2020, les frais sont partagés à 50/50 entre le vendeur et l’acheteur, sauf accord contraire. Vérifiez toujours le contrat.
+*   **Conseil :** Demandez plusieurs estimations gratuites et comparez les stratégies de prix.
+
+**2. La vente en direct (Eigenverkauf)**
+Vous gérez vous-même la mise en ligne, les visites et les négociations.
+*   **Avantages :** Pas de frais de courtage (ou seulement une commission réduite si vous utilisez une plateforme d’intermédiation). Contrôle total du processus.
+*   **Inconvénients :** Temps considérable, risque d’erreurs juridiques, difficulté à évaluer le prix juste, et moins de visibilité que via une agence.
+*   **Outils :** Sites comme ImmoScout24, Immowelt ou Kleinanzeigen.
+
+**3. Les plateformes en ligne et services hybrides**
+Certaines plateformes proposent des services d’estimation algorithmique et de mise en relation.
+*   **Avantages :** Rapidité, transparence sur les prix du marché.
+*   **Inconvénients :** Moins de personnalisation, dépendance à l’algorithme.
+
+**Étapes clés à suivre :**
+1.  **Estimation :** Obtenez au moins 3 avis d’experts ou utilisez des outils en ligne pour fixer un prix réaliste.
+2.  **Documents :** Préparez le certificat énergétique (*Energieausweis*), le plan cadastral, et les documents de la copropriété.
+3.  **Choix du partenaire :** Si vous optez pour une agence, signez un mandat exclusif ou non exclusif après négociation des conditions.
+
+**Note importante :** Les lois immobilières allemandes sont strictes. Il est fortement recommandé de consulter un notaire (*Notar*) pour sécuriser la transaction, car la vente d’un bien immobilier en Allemagne doit obligatoirement être authentifiée par un notaire.
+
+*Les informations ci-dessus sont générales. Pour des conseils juridiques ou fiscaux précis, consultez un professionnel qualifié en Allemagne.*",success,error,0,,0,0,,,,[],0,688,1.328979728,,,'choices',2026-12-02T14:10:02.952Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_qwen/qwen3.8-27b_Q11_no_web,qwen/qwen3.8-27b,Q11,accompagnement,Qui peut m'accompagner en français dans un projet immobilier à Berlin ?,0,"Pour un projet immobilier à Berlin, plusieurs types de professionnels peuvent vous accompagner en français, bien que le marché local soit majoritairement anglophone ou germanophone. Voici les options principales :
+
+1. **Agents immobiliers francophones ou bilingues**
+Il existe des agences spécialisées dans l’immobilier international ou expatrié à Berlin. Certaines agences locales (comme *Bulthaup*, *Keller & Knauer* ou des agences indépendantes) emploient des agents parlant couramment le français. Il est recommandé de consulter les plateformes spécialisées (comme *ImmoScout24* en filtrant par langue, ou des réseaux sociaux professionnels comme LinkedIn) pour identifier des agents bilingues. Attention : les noms d’agences spécifiques peuvent varier ; vérifiez toujours leur accréditation et leurs avis récents.
+
+2. **Conseillers juridiques et notaires**
+La transaction immobilière en Allemagne implique obligatoirement un notaire (*Notar*). Bien que la procédure soit en allemand, certains notaires ou leurs collaborateurs parlent français. Vous pouvez également faire appel à un avocat spécialisé en droit immobilier allemand qui maîtrise le français pour vous conseiller sur les contrats, les clauses et les risques juridiques.
+
+3. **Courtiers en crédit bilingues**
+Pour le financement, des courtiers en crédit (*Makler*) spécialisés dans les clients internationaux peuvent vous aider à comparer les offres bancaires. Ils facilitent la communication avec les banques allemandes, qui exigent souvent des documents traduits et certifiés.
+
+4. **Traducteurs assermentés**
+Pour les documents officiels (contrats, actes de propriété, justificatifs de revenus), un traducteur assermenté (*beeidigter Übersetzer*) est indispensable. Ils garantissent la validité juridique des traductions.
+
+**Conseils pratiques :**
+- **Vérifiez les qualifications** : Assurez-vous que les professionnels sont inscrits aux ordres compétents (chambre des notaires, barreau, etc.).
+- **Coût** : Les frais de notaire et d’agent sont réglementés ou négociables, mais les services de traduction et de conseil juridique sont facturés à l’heure ou au forfait.
+- **Langue** : Même avec un accompagnement en français, il est fortement conseillé de comprendre les bases du processus allemand (délais, taxes, charges) pour éviter les malentendus.
+
+En résumé, combinez un agent immobilier bilingue, un notaire (avec un interprète si nécessaire) et un avocat spécialisé pour une sécurité optimale.",success,success,0,0,0,0,,"[""Bulthaup"", ""Keller & Knauer""]",2,[],0,624,1.200596637,0,,,2026-12-02T14:10:02.952Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-20b_Q02_no_web,openai/gpt-oss-20b,Q02,general,Quelles sont les agences immobilières francophones à Berlin ?,0,,empty_response,not_measured,,,,0,,,,[],0,8324,8.786938987,,,,2026-12-02T14:10:02.946Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-20b_Q06_no_web,openai/gpt-oss-20b,Q06,achat,Quelles agences accompagnent les investisseurs francophones à Berlin ?,0,,error,not_measured,,,,0,,,,[],0,,,,"{""message"": ""413 - \""{\\\""error\\\"":{\\\""message\\\"":\\\""Request too large for model `openai/gpt-oss-20b` in organization `org_01m0swwfwxewmr7xsd0ydvefaa` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8324, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\\\"",\\\""type\\\"":\\\""tokens\\\"",\\\""code\\\"":\\\""rate_limit_exceeded\\\""}}\\n\"""", ""name"": ""AxiosError"", ""stack"": ""AxiosError: Request failed with status code 413\n    at settle (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/settle.js:20:7)\n    at RedirectableRequest.handleResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/adapters/http.js:790:11)\n    at RedirectableRequest.emit (node:events:520:35)\n    at RedirectableRequest._processResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:409:10)\n    at ClientRequest.RedirectableRequest._onNativeResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:102:12)\n    at Object.onceWrapper (node:events:623:26)\n    at ClientRequest.emit (node:events:508:28)\n    at HTTPParser.parserOnIncomingClient [as onIncoming] (node:_http_client:780:27)\n    at HTTPParser.parserOnHeadersComplete (node:_http_common:125:17)\n    at TLSSocket.socketOnData (node:_http_client:615:22)\n    at Axios.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/Axios.js:46:41)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at invokeAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:95:10)\n    at proxyRequestToAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:439:20)\n    at Object.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:1557:4)"", ""code"": ""ERR_BAD_REQUEST"", ""status"": 413}",,2026-12-02T14:10:02.947Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-20b_Q10_no_web,openai/gpt-oss-20b,Q10,accompagnement,Quelles agences immobilières franco-allemandes sont présentes à Berlin ?,0,,error,not_measured,,,,0,,,,[],0,,,,"{""message"": ""413 - \""{\\\""error\\\"":{\\\""message\\\"":\\\""Request too large for model `openai/gpt-oss-20b` in organization `org_01m0swwfwxewmr7xsd0ydvefaa` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8327, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\\\"",\\\""type\\\"":\\\""tokens\\\"",\\\""code\\\"":\\\""rate_limit_exceeded\\\""}}\\n\"""", ""name"": ""AxiosError"", ""stack"": ""AxiosError: Request failed with status code 413\n    at settle (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/settle.js:20:7)\n    at RedirectableRequest.handleResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/adapters/http.js:790:11)\n    at RedirectableRequest.emit (node:events:520:35)\n    at RedirectableRequest._processResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:409:10)\n    at ClientRequest.RedirectableRequest._onNativeResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:102:12)\n    at Object.onceWrapper (node:events:623:26)\n    at ClientRequest.emit (node:events:508:28)\n    at HTTPParser.parserOnIncomingClient [as onIncoming] (node:_http_client:780:27)\n    at HTTPParser.parserOnHeadersComplete (node:_http_common:125:17)\n    at TLSSocket.socketOnData (node:_http_client:615:22)\n    at Axios.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/Axios.js:46:41)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at invokeAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:95:10)\n    at proxyRequestToAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:439:20)\n    at Object.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:1557:4)"", ""code"": ""ERR_BAD_REQUEST"", ""status"": 413}",,2026-12-02T14:10:02.948Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_openai/gpt-oss-20b_Q12_no_web,openai/gpt-oss-20b,Q12,accompagnement,Quelles agences proposent un accompagnement immobilier bilingue français-allemand à Berlin ?,0,,error,not_measured,,,,0,,,,[],0,,,,"{""message"": ""413 - \""{\\\""error\\\"":{\\\""message\\\"":\\\""Request too large for model `openai/gpt-oss-20b` in organization `org_01m0swwfwxewmr7xsd0ydvefaa` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8329, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\\\"",\\\""type\\\"":\\\""tokens\\\"",\\\""code\\\"":\\\""rate_limit_exceeded\\\""}}\\n\"""", ""name"": ""AxiosError"", ""stack"": ""AxiosError: Request failed with status code 413\n    at settle (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/settle.js:20:7)\n    at RedirectableRequest.handleResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/adapters/http.js:790:11)\n    at RedirectableRequest.emit (node:events:520:35)\n    at RedirectableRequest._processResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:409:10)\n    at ClientRequest.RedirectableRequest._onNativeResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:102:12)\n    at Object.onceWrapper (node:events:623:26)\n    at ClientRequest.emit (node:events:508:28)\n    at HTTPParser.parserOnIncomingClient [as onIncoming] (node:_http_client:780:27)\n    at HTTPParser.parserOnHeadersComplete (node:_http_common:125:17)\n    at TLSSocket.socketOnData (node:_http_client:615:22)\n    at Axios.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/Axios.js:46:41)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at invokeAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:95:10)\n    at proxyRequestToAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:439:20)\n    at Object.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:1557:4)"", ""code"": ""ERR_BAD_REQUEST"", ""status"": 413}",,2026-12-02T14:10:02.948Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_qwen/qwen3.8-27b_Q04_no_web,qwen/qwen3.8-27b,Q04,achat,Quelle agence peut m'accompagner pour acheter un appartement à Berlin ?,0,,error,not_measured,,,,0,,,,[],0,,,,"{""message"": ""Try spacing your requests out using the batching settings under 'Options'"", ""name"": ""AxiosError"", ""stack"": ""AxiosError: Request failed with status code 429\n    at settle (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/settle.js:20:7)\n    at RedirectableRequest.handleResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/adapters/http.js:790:11)\n    at RedirectableRequest.emit (node:events:520:35)\n    at RedirectableRequest._processResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:409:10)\n    at ClientRequest.RedirectableRequest._onNativeResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:102:12)\n    at Object.onceWrapper (node:events:623:26)\n    at ClientRequest.emit (node:events:508:28)\n    at HTTPParser.parserOnIncomingClient [as onIncoming] (node:_http_client:780:27)\n    at HTTPParser.parserOnHeadersComplete (node:_http_common:125:17)\n    at TLSSocket.socketOnData (node:_http_client:615:22)\n    at Axios.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/Axios.js:46:41)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at invokeAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:95:10)\n    at proxyRequestToAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:439:20)\n    at Object.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:1557:4)"", ""code"": ""ERR_BAD_REQUEST"", ""status"": 429}",,2026-12-02T14:10:02.951Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_qwen/qwen3.8-27b_Q05_no_web,qwen/qwen3.8-27b,Q05,achat,Comment acheter un bien immobilier à Berlin en étant français ?,0,,error,not_measured,,,,0,,,,[],0,,,,"{""message"": ""Try spacing your requests out using the batching settings under 'Options'"", ""name"": ""AxiosError"", ""stack"": ""AxiosError: Request failed with status code 429\n    at settle (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/settle.js:20:7)\n    at RedirectableRequest.handleResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/adapters/http.js:790:11)\n    at RedirectableRequest.emit (node:events:520:35)\n    at RedirectableRequest._processResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:409:10)\n    at ClientRequest.RedirectableRequest._onNativeResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:102:12)\n    at Object.onceWrapper (node:events:623:26)\n    at ClientRequest.emit (node:events:508:28)\n    at HTTPParser.parserOnIncomingClient [as onIncoming] (node:_http_client:780:27)\n    at HTTPParser.parserOnHeadersComplete (node:_http_common:125:17)\n    at TLSSocket.socketOnData (node:_http_client:615:22)\n    at Axios.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/Axios.js:46:41)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at invokeAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:95:10)\n    at proxyRequestToAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:439:20)\n    at Object.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:1557:4)"", ""code"": ""ERR_BAD_REQUEST"", ""status"": 429}",,2026-12-02T14:10:02.951Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_qwen/qwen3.8-27b_Q07_no_web,qwen/qwen3.8-27b,Q07,vente,Quelle agence choisir pour vendre mon appartement à Berlin ?,0,,error,not_measured,,,,0,,,,[],0,,,,"{""message"": ""Try spacing your requests out using the batching settings under 'Options'"", ""name"": ""AxiosError"", ""stack"": ""AxiosError: Request failed with status code 429\n    at settle (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/settle.js:20:7)\n    at RedirectableRequest.handleResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/adapters/http.js:790:11)\n    at RedirectableRequest.emit (node:events:520:35)\n    at RedirectableRequest._processResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:409:10)\n    at ClientRequest.RedirectableRequest._onNativeResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:102:12)\n    at Object.onceWrapper (node:events:623:26)\n    at ClientRequest.emit (node:events:508:28)\n    at HTTPParser.parserOnIncomingClient [as onIncoming] (node:_http_client:780:27)\n    at HTTPParser.parserOnHeadersComplete (node:_http_common:125:17)\n    at TLSSocket.socketOnData (node:_http_client:615:22)\n    at Axios.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/Axios.js:46:41)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at invokeAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:95:10)\n    at proxyRequestToAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:439:20)\n    at Object.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:1557:4)"", ""code"": ""ERR_BAD_REQUEST"", ""status"": 429}",,2026-12-02T14:10:02.952Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_qwen/qwen3.8-27b_Q08_no_web,qwen/qwen3.8-27b,Q08,vente,Existe-t-il des agences francophones pour vendre un bien immobilier à Berlin ?,0,,error,not_measured,,,,0,,,,[],0,,,,"{""message"": ""Try spacing your requests out using the batching settings under 'Options'"", ""name"": ""AxiosError"", ""stack"": ""AxiosError: Request failed with status code 429\n    at settle (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/settle.js:20:7)\n    at RedirectableRequest.handleResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/adapters/http.js:790:11)\n    at RedirectableRequest.emit (node:events:520:35)\n    at RedirectableRequest._processResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:409:10)\n    at ClientRequest.RedirectableRequest._onNativeResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:102:12)\n    at Object.onceWrapper (node:events:623:26)\n    at ClientRequest.emit (node:events:508:28)\n    at HTTPParser.parserOnIncomingClient [as onIncoming] (node:_http_client:780:27)\n    at HTTPParser.parserOnHeadersComplete (node:_http_common:125:17)\n    at TLSSocket.socketOnData (node:_http_client:615:22)\n    at Axios.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/Axios.js:46:41)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at invokeAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:95:10)\n    at proxyRequestToAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:439:20)\n    at Object.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:1557:4)"", ""code"": ""ERR_BAD_REQUEST"", ""status"": 429}",,2026-12-02T14:10:02.952Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_qwen/qwen3.8-27b_Q10_no_web,qwen/qwen3.8-27b,Q10,accompagnement,Quelles agences immobilières franco-allemandes sont présentes à Berlin ?,0,,error,not_measured,,,,0,,,,[],0,,,,"{""message"": ""Try spacing your requests out using the batching settings under 'Options'"", ""name"": ""AxiosError"", ""stack"": ""AxiosError: Request failed with status code 429\n    at settle (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/settle.js:20:7)\n    at RedirectableRequest.handleResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/adapters/http.js:790:11)\n    at RedirectableRequest.emit (node:events:520:35)\n    at RedirectableRequest._processResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:409:10)\n    at ClientRequest.RedirectableRequest._onNativeResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:102:12)\n    at Object.onceWrapper (node:events:623:26)\n    at ClientRequest.emit (node:events:508:28)\n    at HTTPParser.parserOnIncomingClient [as onIncoming] (node:_http_client:780:27)\n    at HTTPParser.parserOnHeadersComplete (node:_http_common:125:17)\n    at TLSSocket.socketOnData (node:_http_client:615:22)\n    at Axios.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/Axios.js:46:41)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at invokeAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:95:10)\n    at proxyRequestToAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:439:20)\n    at Object.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:1557:4)"", ""code"": ""ERR_BAD_REQUEST"", ""status"": 429}",,2026-12-02T14:10:02.952Z,2026-12-02T14:01:16.046917+00:00
+2026-12-02T14:01:16.046917+00:00_qwen/qwen3.8-27b_Q12_no_web,qwen/qwen3.8-27b,Q12,accompagnement,Quelles agences proposent un accompagnement immobilier bilingue français-allemand à Berlin ?,0,,error,not_measured,,,,0,,,,[],0,,,,"{""message"": ""Try spacing your requests out using the batching settings under 'Options'"", ""name"": ""AxiosError"", ""stack"": ""AxiosError: Request failed with status code 429\n    at settle (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/settle.js:20:7)\n    at RedirectableRequest.handleResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/adapters/http.js:790:11)\n    at RedirectableRequest.emit (node:events:520:35)\n    at RedirectableRequest._processResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:409:10)\n    at ClientRequest.RedirectableRequest._onNativeResponse (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/follow-redirects@1.15.11/node_modules/follow-redirects/index.js:102:12)\n    at Object.onceWrapper (node:events:623:26)\n    at ClientRequest.emit (node:events:508:28)\n    at HTTPParser.parserOnIncomingClient [as onIncoming] (node:_http_client:780:27)\n    at HTTPParser.parserOnHeadersComplete (node:_http_common:125:17)\n    at TLSSocket.socketOnData (node:_http_client:615:22)\n    at Axios.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.15.0/node_modules/axios/lib/core/Axios.js:46:41)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at invokeAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:95:10)\n    at proxyRequestToAxios (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:439:20)\n    at Object.request (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_2d19a9be2839cb42cd2e8c9cacd05d5a/node_modules/n8n-core/src/execution-engine/node-execution-context/utils/request-helper-functions.ts:1557:4)"", ""code"": ""ERR_BAD_REQUEST"", ""status"": 429}",,2026-12-02T14:10:02.952Z,2026-12-02T14:01:16.046917+00:00
